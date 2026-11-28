@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Isatou Diop | IT Student, Educator, Tech Enthusiast</title>
+  <meta name="description" content="Portfolio of Isatou Diop, a second-year IT student and educator.">
+  <!-- Fonts (falls back to system fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__logo">Isatou Diop</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="navMenu" aria-label="Main">
+        <a href="#home" class="nav__link">About</a>
+        <a href="#skills" class="nav__link">Skills</a>
+        <a href="#projects" class="nav__link">Projects</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HOME / HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="hero__hello">Welcome to my portfolio</p>
+          <h1>Isatou Diop</h1>
+          <p class="hero__headline">IT Student | Educator | Tech Enthusiast</p>
+          <p class="hero__intro">Hello! I'm Isatou, a second-year Information Technology student passionate about technology, continuous learning, and sharing knowledge. I enjoy exploring new ideas, developing my skills, and using technology to create meaningful solutions.</p>
+          <div class="hero__buttons">
+            <a href="#projects" class="btn btn--gold">View My Projects</a>
+            <a href="#contact" class="btn btn--outline">Get In Touch</a>
+          </div>
+        </div>
+        <div class="hero__photo">
+          <!-- Replace the src below with your own picture, e.g. images/isatou.jpg -->
+          <img src="assets/images/IMG_7466.jpg" alt="Portrait of Isatou Diop"
+               onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-placeholder',textContent:'Add your photo: images/profile.jpg'}))">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">About Me</h2>
+        <div class="about__grid">
+          <div class="reveal">
+            <p>I am a second-year Bachelor of Science in Information Technology student at the International Open University (IOU), based in Kerr Serign, The Gambia.</p>
+            <p>Alongside my studies, I work as a Theory Instructor, have taught IT as a volunteer, and completed a nine-month internship at American Corner, Banjul. These experiences have shaped my love for teaching and for sharing what I learn.</p>
+            <blockquote class="quote">I believe learning never stops. I am passionate about technology, enjoy discovering new things, and love opportunities that allow me to grow, collaborate, and make a positive impact.</blockquote>
+          </div>
+
+          <div class="reveal">
+            <h3 class="sub">Education</h3>
+            <div class="card edu">
+              <h4>Bachelor of Science in Information Technology</h4>
+              <p>International Open University (IOU)</p>
+              <p class="muted">Currently in second year</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub sub--center reveal">Experience</h3>
+        <!-- Timeline: copy one <li> to add more entries. Edit the date text in each .timeline__date -->
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__date">[Add start date] – Present</span>
+            <h4>Theory Instructor</h4>
+            <p class="timeline__org">Safer Way Driving School</p>
+            <p>Currently working here.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">[Add dates] · 1 month</span>
+            <h4>IT Teacher (Volunteer)</h4>
+            <p class="timeline__org">Bright Minds Academy</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">[Add dates] · 9 months</span>
+            <h4>Intern</h4>
+            <p class="timeline__org">American Corner, Banjul</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--dark" id="skills">
+      <div class="container">
+        <h2 class="section__title reveal">Skills</h2>
+        <div class="grid grid--2">
+          <article class="card card--dark reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2.5 9 2.5 12 0v-5"/></svg>
+            </div>
+            <h3>Teaching</h3>
+            <p>Explaining ideas clearly and helping learners understand, from theory lessons to IT classes.</p>
+          </article>
+          <article class="card card--dark reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12Z"/></svg>
+            </div>
+            <h3>Social Media Management</h3>
+            <p>Managing social media presence and communicating with an online audience.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section__title reveal">Projects</h2>
+        <!-- To add a project, copy one <article class="card project"> block below -->
+        <div class="grid grid--3">
+          <article class="card project reveal">
+            <div class="project__body">
+              <h3>Quiz Maker App</h3>
+              <p>Developed a Quiz Maker application designed to make creating and managing quizzes easier.</p>
+              <!-- Replace # with your real project link -->
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--brown" id="contact">
+      <div class="container">
+        <h2 class="section__title reveal">Contact</h2>
+        <div class="contact__grid">
+          <div class="reveal">
+            <ul class="contact__list">
+              <li><span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+                <a href="mailto:isatoudiop123@gmail.com">isatoudiop123@gmail.com</a></li>
+              <li><span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></span>
+                <!-- Instagram handle as provided: @its_aishad -->
+                <a href="https://www.instagram.com/its_aishad" target="_blank" rel="noopener">@its_aishad</a></li>
+              <li><span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8Z"/></svg></span>
+                <!-- Replace the link with your exact Facebook profile URL -->
+                <a href="https://www.facebook.com/search/top?q=Isatou%20Diop" target="_blank" rel="noopener">Isatou Diop</a></li>
+              <li><span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+                <span>Kerr Serign, The Gambia</span></li>
+            </ul>
+          </div>
+
+    
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <p class="footer__name">Isatou Diop</p>
+        <p class="footer__tag">Learning, Building, and Growing Through Technology.</p>
+      </div>
+      <div class="footer__social">
+        <a href="https://www.instagram.com/its_aishad" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/search/top?q=Isatou%20Diop" target="_blank" rel="noopener">Facebook</a>
+        <a href="mailto:isatoudiop123@gmail.com">Email</a>
+      </div>
+      <p class="footer__copy">&copy; <span id="year"></span> Isatou Diop. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
